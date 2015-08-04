@@ -3,10 +3,10 @@
 
 ## Hlavička měření ##
 
-http://czbrd.googlecode.com/files/mereni1.JPG
+![mereni1.JPG](mereni1.JPG)
 
 ## Poškození ##
-http://czbrd.googlecode.com/files/mereni2.JPG
+![mereni2.JPG](mereni2.JPG)
 **Desky** – _oznámkování 1-5_<br>
 1) OK, <br>
 2) poškozené hrany a rohy,<br>
@@ -48,17 +48,17 @@ http://czbrd.googlecode.com/files/mereni2.JPG
 
 
 <h2>Poškození obálky</h2>
-<a href='http://czbrd.googlecode.com/files/mereni3Obalka.JPG'>http://czbrd.googlecode.com/files/mereni3Obalka.JPG</a>
+![mereni3Obalka.JPG](mereni3Obalka.JPG)
 
 <h2>Poškození papíru</h2>
-<a href='http://czbrd.googlecode.com/files/mereni4Papir.JPG'>http://czbrd.googlecode.com/files/mereni4Papir.JPG</a>
+![mereni4Papir.JPG](mereni4Papir.JPG)
 
 <h2>Poškození dokumentu</h2>
-<a href='http://czbrd.googlecode.com/files/mereni5Dokumentu.JPG'>http://czbrd.googlecode.com/files/mereni5Dokumentu.JPG</a>
+![mereni5Dokumentu.JPG](mereni5Dokumentu.JPG)
 
 <h2>Měření</h2>
 
-<a href='http://czbrd.googlecode.com/files/mereni6Mereni.JPG'>http://czbrd.googlecode.com/files/mereni6Mereni.JPG</a>
+![mereni6Mereni.JPG](mereni6Mereni.JPG)
 
 <b>Kde</b> – <i>napsat lokaci, kde se měřilo pomocí zkratky</i> <br>
 HS – hřbet střed, <br>
