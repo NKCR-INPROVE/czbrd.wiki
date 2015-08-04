@@ -1,3 +1,3 @@
 # Identifikace exempláře #
 
-http://czbrd.googlecode.com/files/identifikaceExemplare.JPG
+![identifikaceExemplare.JPG](identifikaceExemplare.JPG)
