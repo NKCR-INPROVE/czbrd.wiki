@@ -2,11 +2,11 @@
 
 ## Identifikace exempláře ##
 
-http://czbrd.googlecode.com/files/identifikaceExemplare.JPG
+![identifikaceExemplare.JPG](identifikaceExemplare.JPG)
 
 ## Fyzický popis exempláře ##
 
-http://czbrd.googlecode.com/files/fyzPopisExemplare.JPG
+![fyzPopisExemplare.JPG](fyzPopisExemplare.JPG)
 
 **Typ fondu** – _výběr ze 3 možností_ = monografie, periodika, hudebniny
 
