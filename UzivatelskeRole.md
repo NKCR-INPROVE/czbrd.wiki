@@ -8,7 +8,7 @@ Uživatelská práva pro práci v aplikaci Průzkum novodobých fondů jsou dán
   * Vidí pouze záznamy vlastní organizace
   * Může zakládat nové záznamy v agendě Exemplář a v rámci nich záznamy o Přílohách a Evidenci měření
   * Může editovat pouze záznamy vlastní organizace
-  * Může zpustit funkci „Uložit původní měření a vyčistit formulář“
+  * Může spustit funkci „Uložit původní měření a vyčistit formulář“
   * Může mazat pouze záznamy, které sám založil
 
 ### Korektor ###
@@ -19,7 +19,7 @@ Uživatelská práva pro práci v aplikaci Průzkum novodobých fondů jsou dán
 
 ### Správce fondu ###
   * Vidí všechny záznamy v agendě Exemplář napříč organizacemi
-  * Bude moci zpustit funkci „Aktualizace bibliografických dat z Alephu“
+  * Bude moci spustit funkci „Aktualizace bibliografických dat z Alephu“
 
 ### Lokální administrátor ###
   * Může otevřít agendu Administrace uživatelů
@@ -27,8 +27,8 @@ Uživatelská práva pro práci v aplikaci Průzkum novodobých fondů jsou dán
   * Může zakládat nové „Běžné uživatele“  a „Správce fondu“ v rámci vlastní organizace
   * Může editovat pouze uživatele vlastní organizace
   * Může deaktivovat / aktivovat uživatele
-  * Může zpustit funkci „Změnit heslo“
-  * Může zpustit funkci „Kopírovat uživatelské nastavení“
+  * Může spustit funkci „Změnit heslo“
+  * Může spustit funkci „Kopírovat uživatelské nastavení“
 
 
 ### Správce aplikace ###
