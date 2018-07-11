@@ -19,4 +19,4 @@ Funkce
   * [Přihlášení do aplikace](http://195.113.134.25:8108/czbrd/plaant)
 
 ### Požadavky na externí programy
-  * [Aktualizace záznamů pomocí X-Serveru Alephu](AktualizaceAleph)
+  * [Požadavky na funkcionalitu Alephu pro aktualizace záznamů pomocí X-Serveru Alephu](AktualizaceAleph)
