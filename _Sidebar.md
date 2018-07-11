@@ -17,3 +17,6 @@ Funkce
   * [Oznámení o chybách a návrzích](http://code.google.com/p/czbrd/issues/list)
 
   * [Přihlášení do aplikace](http://195.113.134.25:8108/czbrd/plaant)
+
+### Požadavky na externí programy
+  * [Aktualizace záznamů pomocí X-Serveru Alephu](AktualizaceAleph)
