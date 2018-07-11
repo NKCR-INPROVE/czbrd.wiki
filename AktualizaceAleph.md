@@ -1,5 +1,5 @@
 # Požadavky na aktualizování záznamů v reliefu pro Průzkum novodobých fondů (CZBRD) pomocí X-Serveru Alephu
-Pokud je u záznamu uloženo sysNo pokračuje se na volbu [1](https://github.com/NKCR-INPROVE/czbrd/wiki/_new#1-zn%C3%A1me-sysno-z%C3%A1znamu), jinak se pokračuje na volby [2](https://github.com/NKCR-INPROVE/czbrd/wiki/_new#2-sysno-z%C3%A1znamu-je-nezn%C3%A1m%C3%A9-ale-zn%C3%A1me-%C4%8Darov%C3%BD-k%C3%B3d-%C4%8Di-%C4%8D%C3%ADslo-%C4%8Cnb).
+Pokud je u záznamu uloženo sysNo pokračuje se na volbu [1](https://github.com/NKCR-INPROVE/czbrd/wiki/AktualizaceAleph#1-zn%C3%A1me-sysno-z%C3%A1znamu), jinak se pokračuje na volby [2](https://github.com/NKCR-INPROVE/czbrd/wiki/AktualizaceAleph#2-sysno-z%C3%A1znamu-je-nezn%C3%A1m%C3%A9-ale-zn%C3%A1me-%C4%8Darov%C3%BD-k%C3%B3d-%C4%8Di-%C4%8D%C3%ADslo-%C4%8Cnb).
 <br>
 ## 1. Známe sysNo záznamu
 
