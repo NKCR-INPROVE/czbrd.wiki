@@ -20,4 +20,4 @@ Funkce
 
 ### Požadavky na externí programy
   * [Požadavky na funkcionalitu Alephu pro aktualizace záznamů pomocí X-Serveru Alephu](AktualizaceAleph)
- * [Požadavky na txt/XML soubor pro import](AktualizaceAleph)
+ * [Požadavky na txt/XML soubor pro import](ImportXml)
