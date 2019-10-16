@@ -1,0 +1,1 @@
+Požadavky na soubor.xml pro import dat do CZBRD
