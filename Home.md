@@ -5,4 +5,4 @@ Aplikace využívající infrastruktury Registru digitalizace je určena k evide
 ### [Oznámení o chybách a návrzích](https://github.com/incad/czbrd/issues) ###
 
 
-### [Požadavky na funkcionalitu Alephu pro aktualizace záznamů pomocí X-Serveru Alephu](AktualizaceAleph) ###
+### [Požadavky na funkcionalitu Alephu pro aktualizace záznamů pomocí X-Serveru Alephu](Aktualizace Aleph) ###
