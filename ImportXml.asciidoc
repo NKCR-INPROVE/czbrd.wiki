@@ -93,3 +93,5 @@ Požadavky na soubor.xml pro import dat do CZBRD
     </record>
 </collection>
 ```
+
+V názvu souboru musí být uvedeno, pod kterou agendu se má záznam importovat. Název souboru může vypadat takto ```osf02.xml```
