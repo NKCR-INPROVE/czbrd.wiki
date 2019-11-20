@@ -6,4 +6,4 @@ Aplikace využívající infrastruktury Registru digitalizace je určena k evide
 
 
 ### [Požadavky na funkcionalitu Alephu pro aktualizace záznamů pomocí X-Serveru Alephu](AktualizaceAleph) ###
-### [Požadavky na import dat do CZBRD](ImportXml) ###
+### [Požadavky na import dat do CZBRD](Import-Xml) ###
