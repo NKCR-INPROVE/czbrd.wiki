@@ -1,5 +1,6 @@
 Požadavky na soubor.xml pro import dat do CZBRD
 
+```
 <?xml version = "1.0" encoding = "UTF-8"?>
   <collection xmlns="http://www.loc.gov/MARC21/slim" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/MARC21/slim http://www.loc.gov/standards/marcxml/schema/MARC21slim.xsd">
 	<record xmlns="http://www.loc.gov/MARC21/slim" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/MARC21/slim http://www.loc.gov/standards/marcxml/schema/MARC21slim.xsd">
@@ -90,4 +91,5 @@ Požadavky na soubor.xml pro import dat do CZBRD
         <subfield code="d">r. 1927/28,1933/34</subfield>
       </datafield>
     </record>
-</collection>  
+</collection>
+```
