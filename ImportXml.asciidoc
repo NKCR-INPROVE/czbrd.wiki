@@ -1,6 +1,6 @@
 Požadavky na soubor.xml pro import dat do CZBRD
 
-`<?xml version = "1.0" encoding = "UTF-8"?>
+<?xml version = "1.0" encoding = "UTF-8"?>
   <collection xmlns="http://www.loc.gov/MARC21/slim" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/MARC21/slim http://www.loc.gov/standards/marcxml/schema/MARC21slim.xsd">
 	<record xmlns="http://www.loc.gov/MARC21/slim" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/MARC21/slim http://www.loc.gov/standards/marcxml/schema/MARC21slim.xsd">
       <leader>00000nas a22      a 4500</leader>
@@ -91,4 +91,3 @@ Požadavky na soubor.xml pro import dat do CZBRD
       </datafield>
     </record>
 </collection>  
-`
